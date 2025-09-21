@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/logo.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link
+      rel="preload"
+      href="/src/assets/fonts/Hero New Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="/src/assets/fonts/Hero New Regular.woff"
+      as="font"
+      type="font/woff"
+      crossorigin="anonymous"
+    />
+    <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+    <!-- Add Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.css"
+    />
+    <title>Greenlight</title>
+  </head>
+  <body>
+    <!-- <div id="app"></div> -->
+
+    <header
+      class="bg-[url('/assets/images/hero-bg.svg')] bg-center bg-cover bg-no-repeat min-h-screen."
+    >
+      <!-- Header Section -->
+      <div class="px-4 lg:px-8 py-4 ">
+   <div>
+     
+        <div class="hidden md:flex md:flex-row justify-end gap-4 md:gap-10 mb-6 p-4">    
+            <div class="flex items-center text-[var(--lightText)] gap-2">     
+                <span class="iconify text-[var(--secondary)] w-4 h-4" data-icon="ic:baseline-email" data-inline="false"></span>     
+                <a href="mailto:info@greenlight-digital.co.uk" class="hover:underline">info@greenlight-digital.co.uk</a>   
+            </div>    
+            <div class="flex items-center text-[var(--lightText)] gap-2">     
+                <span class="iconify text-[var(--secondary)] w-4 h-4" data-icon="ic:baseline-local-phone" data-inline="false"></span>     
+                <a href="tel:+1234567890" class="hover:underline text-[var(--lightText)]">+123 456 7890</a>   
+            </div>    
+            <div class="flex items-center text-[var(--lightText)] gap-2">     
+                <a href="#facebook" class="hover:opacity-75">       
+                    <span class="iconify text-[var(--secondary)] w-4 h-4" data-icon="nrk:some-facebook" data-inline="false"></span>     
+                </a>      
+                <a href="#linkedin" class="hover:opacity-75">       
+                    <span class="iconify text-[var(--secondary)] w-4 h-4" data-icon="akar-icons:linkedin-fill" data-inline="false"></span>     
+                </a>      
+                <a href="#instagram" class="hover:opacity-75">       
+                    <span class="iconify text-[var(--secondary)] w-4 h-4" data-icon="nrk:some-instagram" data-inline="false"></span>     
+                </a>   
+            </div> 
+        </div>
+    </div>
+
+        <nav class="sticky top-0 z-40 w-full">
+          <div class="flex justify-between items-center gap-4 mb-12">
+            <!-- Logo Section -->
+            <div>
+              <img
+                src="/assets/icons/logo.svg"
+                alt="Logo"
+                class=""
+              />
+            </div>
+
+            <!-- Hamburger Icon for Small Screens -->
+            <button
+              id="hamburger-menu"
+              class=" block md:hidden text-[var(--secondary)] focus:outline-none z-50 relative"
+            >
+               <span
+                class="iconify text-[var(--secondary)] !w-12 !h-12 block md:hidden"
+                data-icon="eva:menu-2-fill"
+                data-inline="false"
+              ></span>
+
+          
+            </button>
+
+            <!-- Navigation Links for Desktop -->
+            <div class="hidden md:flex flex-row gap-4 items-center">
+              <ul
+                class="flex flex-row gap-4 text-[var(--lightText)] font-extrabold lg"
+              >
+                <li>
+                  <a href="#home" class="hover:underline">Our Websites</a>
+                </li>
+                <li><a href="#about" class="hover:underline">About Us</a></li>
+                <li><a href="#services" class="hover:underline">Reviews</a></li>
+              </ul>
+              <button class="btn-secondary !font-extrabold w-[167px]">
+                Talk to us
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Navigation Menu -->
+          <div
+            id="nav-links"
+            class="md:hidden hidden absolute top-full left-0 right-0 bg-[var(--primary)] bg-opacity-95 backdrop-blur-sm rounded-lg mt-2 z-40"
+          >
+            <div class="flex flex-col p-6">
+              <ul
+                class="flex flex-col gap-4 text-[var(--lightText)] font-extrabold text-lg mb-6"
+              >
+                <li>
+                  <a
+                    href="#home"
+                    class="hover:underline block py-2 mobile-nav-link"
+                    >Our Websites</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#about"
+                    class="hover:underline block py-2 mobile-nav-link"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#services"
+                    class="hover:underline block py-2 mobile-nav-link"
+                    >Reviews</a
+                  >
+                </li>
+              </ul>
+              <button class="btn-secondary !text-[#232323] !font-extrabold w-full">
+                Talk to us
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Main Banner Section -->
+        <section
+          class="flex flex-col lg:flex-row justify-between items-center gap-8"
+        >
+          <!-- Left Content -->
+          <div class="max-w-4xl">
+            <div class="leading-tight">
+              <h1 class="text-[var(--lightText)] font-extrabold">Ready To Go</h1>
+              <h4 class="text-[var(--secondary)] font-extrabold">
+                Smart and efficient websites
+              </h4>
+            </div>
+            <p class="lg text-[var(--lightText)] my-4">
+              We specialize in building high-quality, template-based websites
+              that save you time, energy, and money without sacrificing design
+              or functionality.
+            </p>
+
+            <p class="lg text-[var(--lightText)] font-bold mb-6">
+              Talk to us and we'll get you up and running!
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button class="btn-secondary w-full sm:w-[195px]">
+                Our Websites
+              </button>
+              <button class="btn-tertiary w-full sm:w-[167px]">
+               Talk to us
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Content (Image) -->
+          <div class="relative flex-shrink-0">
+            <div class="">
+              <img
+                src="/assets/images/spinner.png"
+                alt="Spinning image"
+                class=" 2xl:max-w-[681px] spin "
+              />
+            </div>
+            <img
+              src="/assets/images/phone.png"
+              alt=""
+              class="absolute right-0 left-0 bottom-0 max-w-full h-auto"
+            />
+          </div>
+        </section>
+      </div>
+
+      <div class="flex items-center gap-4 px-4 lg:px-8 py-4 ">
+        <span
+              class="iconify text-[var(--lightText)] !w-8 !h-8"
+              data-icon="akar-icons:arrow-down"
+              data-inline="false"
+            ></span>
+
+           <button class="text-[var(--lightText)] font-extrabold"> Affordable options</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="py-8">
+        <!-- ---------------------Section 1--------------------- -->
+        <div
+          class="flex flex-col flex-col-reverse mx-2 lg:mx-10 lg:flex-row justify-between items-center mb-8 gap-4"
+        >
+          <div class="flex  sm:flex-row items-center gap-4">
+            <h2 class="text-[var(--primary)] font-extrabold">Our Websites</h2>
+            <div class="flex gap-4">
+              <button
+                class="rounded-full w-[43px] h-[43px] !bg-[var(--secondary)] swiper-button-prev-custom"
+              >
+                <span
+                  class="iconify text-[var(--tertiary)] !w-4.5 !h-4.5"
+                  data-icon="ion:arrow-back-sharp"
+                  data-inline="false"
+                ></span>
+              </button>
+              <button
+                class="rounded-full w-[43px] h-[43px] !bg-[var(--secondary)] swiper-button-next-custom"
+              >
+                <span
+                  class="iconify text-[var(--tertiary)] !w-5 !h-5 font-bold"
+                  data-icon="ion:arrow-forward-sharp"
+                  data-inline="false"
+                ></span>
+              </button>
+            </div>
+          </div>
+          <button class="btn-secondary w-full lg:w-[250px]">
+            See More Websites
+          </button>
+        </div>
+
+        <!-- ----------------------------------------section 3 with Swiper-------------------------------------- -->
+        <div class="swiper websiteSwiper mb-16">
+          <div class="swiper-wrapper" id="websiteCards">
+            <!-- Website cards  -->
+          </div>
+        </div>
+
+        <!-- ----------------------------------------section 4-------------------------------------- -->
+    <div class="flex flex-col lg:flex-row gap-5 my-30">
+  <div class="my-8 relative w-full lg:w-[50%] h-[450px] lg:h-[822px] bg-[var(--secondary)] rounded-r-none lg:rounded-r-[67px] rounded-t-[20px] lg:rounded-t-none">
+    <img
+      src="/assets/images/phones.png"
+      alt=""
+      class="absolute top-0 md:-top-32 left-0 max-w-full h-auto"
+    />
+  </div>
+
+  <div class="my-8 relative w-full lg:w-[50%] h-[822px] bg-[#F5F5F5] p-6 lg:p-14 rounded-l-[67px] flex flex-col justify-center">
+    <p class="text-[clamp(2rem,8vw,4.375rem)] font-bold text-[var(--primary)]">
+      Get your website in
+    </p>
+    <p class="text-[clamp(2rem,8vw,4.375rem)] font-bold text-[var(--secondary)]">
+      three easy steps
+    </p>
+    <img src="/assets/images/steps.png" class="my-8 max-h-[386px] max-w-[386px] absolute -bottom-20 right-0 hidden md:block" />
+
+    <div>
+      <!-- Step 1: Select -->
+      <div class="flex items-center gap-4">
+        <div class=" h-[50px] sm:h-[78px] w-[50px] sm:w-[78px] p-2 rounded-full bg-[var(--secondary)] flex justify-center items-center">
+          <img src="/assets/images/arrow.svg" alt="Select" />
+        </div>
+        <div class="flex flex-col">
+          <p class="font-extrabold text-[var(--primary)]">Select</p>
+          <p class="text-[var(--primary)] text-base lg:text-lg">
+            From our library of professional-grade templates.
+          </p>
+        </div>
+      </div>
+
+      <img src="/assets/images/line.png" class="mx-10 py-3" />
+
+      <!-- Step 2: Customize -->
+      <div class="flex items-center gap-4">
+        <div class="h-[50px] sm:h-[78px] w-[50px] sm:w-[78px] rounded-full p-2 bg-[var(--secondary)] flex justify-center items-center">
+          <img src="/assets/images/custom.svg" alt="Customise" />
+        </div>
+        <div class="flex flex-col">
+          <p class="font-extrabold text-[var(--primary)]">Customise</p>
+          <p class="text-[var(--primary)] text-base lg:text-lg">
+            With brand-specific colors, fonts, and images to make the site uniquely yours.
+          </p>
+        </div>
+      </div>
+
+      <img src="/assets/images/line.png" class="mx-10 py-3" />
+
+
+      <div class="flex items-center gap-4">
+        <div class="h-[50px] sm:h-[78px] w-[50px] sm:w-[78px] p-2 rounded-full bg-[var(--secondary)] flex justify-center items-center">
+          <img src="/assets/images/plane.svg" alt="Launch" />
+        </div>
+        <div class="flex flex-col">
+          <p class="font-extrabold text-[var(--primary)]">Launch</p>
+          <p class="text-[var(--primary)] text-base lg:text-lg">
+            A website that’s ready to go live and drive results.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="flex">
+        <img src="/assets/images/l-line.png" class="ml-10 py-3" />
+        <button class="btn-tertiary !text-[var(--tertiary)] w-[167px] mt-8 lg:mt-24 mx-4">
+          Talk to Us
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+        <!-- ----------------------------------------section 5-------------------------------------- -->
+<div class="sm:bg-[url('/assets/images/bg-form.svg')] bg-center bg-cover bg-no-repeat min-h-[1200px] relative mb-16 pt-[30px]">
+  <div class="bg-[var(--background)] w-full max-w-[824px] px-10 py-20 rounded-[43px] ml-[0px] lg:ml-[50px]">
+    <h2 class="text-[var(--primary)] mb-4 font-extrabold">
+      We're all about simplicity, speed and results
+    </h2>
+  
+    <div class="flex flex-col max-w-[573px]">
+      <p class="text-[var(--primary)] mb-4">
+        Our unique approach combines pre-designed templates with customisation options to match your brand's unique identity. This means you get a beautifully designed, fully responsive, and optimised website faster than ever, with the confidence that everything is crafted with intention and expertise.
+      </p>
+    
+      <p class="text-[var(--primary)] mb-6">
+        We're not just building websites; we're powering up your online presence <b>so you can focus on what you do best.</b>
+      </p>
+    </div>
+
+    <div class="flex flex-col sm:flex-row gap-4">
+      <button class="btn-primary w-full sm:w-[140px]">
+        Find Out More
+      </button>
+      <button class="btn-tertiary !text-[var(--tertiary)] w-full sm:w-[140px]">
+        Talk To Us
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
+        <!-- ----------------------------------------section 6-------------------------------------- -->
+        <div class="bg-[var(--primary)] py-[67px] px-[39px]  ">
+          <p class="text-[var(--lightText)] text-[29px] mb-8">
+            HERE'S WHAT TO EXPECT
+          </p>
+
+          <div id="expectationCards" class="grid grid-cols-1 gap-6 mb-8">
+      
+            <!-- Expectation cards will be dynamically generated here -->
+          </div>
+
+          <div
+            class="bg-[var(--background)]  p-3 lg:p-7 mx-auto container rounded-lg flex flex-col lg:flex-row gap-4"
+          >
+            <img
+              src="/assets/images/left-img.svg"
+              alt=""
+              class="max-w-full h-auto lg:w-1/3"
+            />
+            <div class="flex-1">
+              <span
+                class="inline-block w-full ml-0 lg:-ml-30 lg:w-[356px] text-[var(--primary)] p-3 rounded bg-[var(--secondary)] mb-4"
+                >A message from our founder</span
+              >
+              <p
+                class="text-[var(--primary)] ml-0 lg:-ml-30 font-bold lg:leading-[88px] text-[clamp(2rem,6vw,4.375rem)] mb-4"
+              >
+                Greenlight was created to fix the pitfalls I've seen over my 20
+                year career
+              </p>
+              <p class="text-[var(--primary)] mb-4">
+                When I started this journey, I had one goal in mind: to simplify
+                the process of building high-quality websites for businesses
+                like yours. I've seen too many people overwhelmed by complicated
+                tech, overblown costs, and endless delays—and I knew there had
+                to be a better way. At Green Light Digital, we believe every
+                business deserves a professional online presence without the
+                stress. That's why we focus on speed, affordability, and
+                transparency, delivering websites that not only look amazing but
+                are ready to drive results.
+              </p>
+
+              <p class="text-[var(--primary)] mb-4">
+                At Green Light Digital, we believe every business deserves a
+                professional online presence without the stress. That’s why we
+                focus on speed, affordability, and transparency, delivering
+                websites that not only look amazing but are ready to drive
+                results.
+              </p>
+              <p class="text-[var(--primary)] font-bold mb-2">
+                Thank you for trusting us with your vision. We're excited to
+                help you bring it to life!
+              </p>
+              <div>
+             <div class="flex gap-1">
+                 <img src="/assets/images/Brown.png" alt=""  class="w-[126px] h-[60px]"/>
+                <img src="/assets/images/Daniel.png" alt="" class="w-[126px] h-[60px]"/>
+             </div>
+              </div>
+              
+              <div class=" flex gap-5 lg:gap-40">
+                <div>
+                <p class="text-[var(--primary)]">Founder & Director</p>
+              <p class="text-[var(--primary)] font-bold">Daniel Brown</p>
+              </div>
+
+              <button class="w-[174px] btn-primary">Get Started</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="my-16 mx-2 lg:mx-10">
+          <div
+            class="flex flex-col lg:flex-row justify-between items-start lg:items-center mb-8 gap-4"
+          >
+            <div>
+              <h2 class="text-[var(--primary)] font-bold mb-2">
+                Greenlight giving back
+              </h2>
+              <p class="text-[var(--primary)] max-w-3xl">
+                First and foremost, we are business, but we are also doing our
+                bit to be the good guys! Here's how we're supporting the local
+                community.
+              </p>
+            </div>
+            <div class="flex">
+              <button class="btn-primary w-[200px] rounded-[16px]">
+             Find Out More
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div>
+              <img
+                src="/assets/images/learning-support.png"
+                alt=""
+                class="w-full mb-4"
+              />
+              <p class="text-[var(--primary)] font-bold text-[25px] mb-2">
+                Family In Action
+              </p>
+              <p class="text-[var(--primary)]">
+                We donate 1% of our profits to this vital charity, helping
+                families in need.
+              </p>
+            </div>
+
+           
+
+            <div>
+              <img
+                src="/assets/images/support.png"
+                alt=""
+                class="w-full mb-4"
+              />
+              <p class="text-[var(--primary)] font-bold text-[25px] mb-2">
+                Community support
+              </p>
+              <p class="text-[var(--primary)]">
+                We create free websites for businesses in need, keeping them
+                online and operational during challenging times.
+              </p>
+            </div>
+
+            <div>
+              <img
+                src="/assets/images/learning-support.png"
+                alt=""
+                class="w-full mb-4"
+              />
+              <p class="text-[var(--primary)] font-bold text-[25px] mb-2">
+                Learning Support
+              </p>
+              <p class="text-[var(--primary)]">
+                We train and employ young adults with disabilities to build
+                confidence, develop web skills, and earn a meaningful income.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ----------------------------------------section 7 Reviews-------------------------------------- -->
+        <div class="my-16 mx-2 lg:mx-10">
+          <div
+            class="flex flex-col flex-col-reverse lg:flex-row justify-between items-start lg:items-center mb-8 gap-4"
+          >
+            <div
+              class="flex flex-row items-start sm:items-center gap-3"
+            >
+              <h2 class="text-[var(--primary)] font-bold">
+                What our clients say
+              </h2>
+              <div class="flex gap-4">
+                <button
+                  class="rounded-full w-[43px] h-[43px] !bg-[var(--secondary)] swiper-button-prev-reviews"
+                >
+                  <span
+                    class="iconify text-[var(--tertiary)] !w-4.5 !h-4.5"
+                    data-icon="ion:arrow-back-sharp"
+                    data-inline="false"
+                  ></span>
+                </button>
+                <button
+                  class="rounded-full w-[43px] h-[43px] !bg-[var(--secondary)] swiper-button-next-reviews"
+                >
+                  <span
+                    class="iconify text-[var(--tertiary)] !w-5 !h-5 font-bold"
+                    data-icon="ion:arrow-forward-sharp"
+                    data-inline="false"
+                  ></span>
+                </button>
+              </div>
+            </div>
+            <button class="btn-primary w-[200px] rounded-[16px]">
+              Read More Reviews
+            </button>
+          </div>
+
+          <div class="swiper reviewsSwiper">
+            <div class="swiper-wrapper" id="reviews-container">
+              <!-- Reviews will be dynamically generated here -->
+            </div>
+          </div>
+        </div>
+
+        <div class="my-16 mx-2 lg:mx-10">
+          <div class="flex  flex-col   lg:flex-row justify-between">
+            <h2 class="text-[var(--primary)] font-bold mb-6">
+              Follow us on social media
+            </h2>
+          
+
+              <div class="flex items-center !text-[var(--lightText)] gap-2 mb-6">
+            <a href="#facebook" class=" w-[66px] h-[64px] rounded-[14px] flex justify-center items-center bg-[var(--primary)]">
+              <span
+                class="iconify text-[var(--secondary)]  w-5 h-9"
+                data-icon="nrk:some-facebook"
+                data-inline="false"
+              ></span>
+            </a>
+
+            <a
+              href="#linkedin"
+             class=" w-[66px] h-[64px] rounded-[14px] bg-[var(--primary)] flex justify-center items-center "
+            >
+              <span
+                class="iconify text-[var(--secondary)]   w-5 h-9"
+                data-icon="akar-icons:linkedin-fill"
+                data-inline="false"
+              ></span>
+            </a>
+
+            <a
+              href="#instagram"
+             class=" w-[66px] h-[64px] rounded-[14px] bg-[var(--primary)] flex justify-center items-center "
+            >
+              <span
+                class="iconify text-[var(--secondary)]   w-5 h-9"
+                data-icon="nrk:some-instagram"
+                data-inline="false"
+              ></span>
+            </a>
+          </div>
+          </div>
+          <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 mx-auto container">
+            <img src="/assets/images/business.png" />
+            <img src="/assets/images/business2.png" />
+            <img src="/assets/images/business.png" />
+            <img src="/assets/images/business2.png" />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ------------------------------------Footer----------------------------------- -->
+
+<footer class="bg-[var(--tertiary)] pt-8">
+  <div class="mx-auto flex flex-col md:flex-row justify-between space-y-8 md:space-y-0 px-4 lg:!px-16">
+    
+    <!-- Left Section (Contact Info) -->
+    <div class="space-y-4 md:w-1/2">
+      <h2 class="text-[var(--secondary)] font-bold">Let's talk</h2>
+      <p class="text-[var(--lightText)] lgx max-w-[465px]">
+        If you have any questions or would like to get started, get in touch
+        using our form and a member of our team will be in touch as soon as
+        possible.
+      </p>
+      <div>
+        <p class="text-[var(--lightText)] lgx">
+          Alternatively, you can reach us via:
+        </p>
+        <ul class="space-y-2 mt-4">
+          <li class="text-[var(--lightText)] flex items-center gap-2">
+            <span
+              class="iconify text-[var(--secondary)] !w-6 !h-5"
+              data-icon="ic:baseline-email"
+              data-inline="false"
+            ></span>
+            <a
+              href="mailto:info@greenlight-digital.co.uk"
+              class="text-[var(--lightText)] hover:text-[var(--secondary)]"
+              >info@greenlight-digital.co.uk</a
+            >
+          </li>
+          <li class="text-[var(--lightText)] flex items-center gap-2">
+            <span
+              class="iconify text-[var(--secondary)] !w-6 !h-5"
+              data-icon="ic:baseline-local-phone"
+              data-inline="false"
+            ></span>
+            <a
+              href="tel:+1234557890"
+              class="text-[var(--lightText)] hover:text-[var(--secondary)]"
+              >01234 567 890</a
+            >
+          </li>
+        </ul>
+
+        <div class="flex items-center gap-4 mt-4">
+          <a href="#facebook" class="hover:opacity-80">
+            <span
+              class="iconify text-[var(--secondary)] !w-6 !h-6"
+              data-icon="nrk:some-facebook"
+              data-inline="false"
+            ></span>
+          </a>
+
+          <a href="#linkedin" class="hover:opacity-80">
+            <span
+              class="iconify text-[var(--secondary)] !w-6 !h-6"
+              data-icon="akar-icons:linkedin-fill"
+              data-inline="false"
+            ></span>
+          </a>
+
+          <a href="#instagram" class="hover:opacity-80">
+            <span
+              class="iconify text-[var(--secondary)] !w-6 !h-6"
+              data-icon="nrk:some-instagram"
+              data-inline="false"
+            ></span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Section (Form) -->
+    <div
+      class="w-full md:w-1/2 border-l-4 border-t-4 border-b-4 border-[var(--secondary)] p-6 rounded-l-[67px]"
+    >
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="flex flex-col space-y-4">
+          <div>
+            <label
+              class="text-[var(--lightText)] lgx font-extrabold block mb-2"
+            >
+              Name
+            </label>
+            <input
+              type="text"
+              class="w-full p-3 border border-[var(--secondary)] rounded-sm bg-transparent text-[var(--lightText)] focus:outline-none focus:ring-2 focus:ring-[var(--secondary)]"
+            />
+          </div>
+          <div>
+            <label
+              class="text-[var(--lightText)] lgx font-extrabold block mb-2"
+            >
+              Email
+            </label>
+            <input
+              type="email"
+              class="w-full p-3 border border-[var(--secondary)] rounded-sm bg-transparent text-[var(--lightText)] focus:outline-none focus:ring-2 focus:ring-[var(--secondary)]"
+            />
+          </div>
+          <div>
+            <label
+              class="text-[var(--lightText)] lgx font-extrabold block mb-2"
+            >
+              Telephone
+            </label>
+            <input
+              type="tel"
+              class="w-full p-3 border border-[var(--secondary)] rounded-sm bg-transparent text-[var(--lightText)] focus:outline-none focus:ring-2 focus:ring-[var(--secondary)]"
+            />
+          </div>
+        </div>
+
+        <div class="flex flex-col">
+          <div class="flex-1">
+            <label
+              class="text-[var(--lightText)] lgx font-extrabold block mb-2"
+            >
+              Message
+            </label>
+            <textarea
+              placeholder="Your message here..."
+              class="border border-[var(--secondary)] rounded-sm h-[215px] w-full p-3 bg-transparent text-[var(--lightText)] resize-none focus:outline-none focus:ring-2 focus:ring-[var(--secondary)]"
+            ></textarea>
+          </div>
+          <button class="w-[200px] h-[51px] btn-secondary mt-4">
+            Submit
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div
+    class="flex flex-col lg:flex-row justify-between items-center mt-8 pt-8 lg:!px-16 border-t border-gray-600"
+  >
+    <div class="mb-4 lg:mb-0">
+      <img src="/assets/icons/logo.svg" alt="Logo" class="h-12" />
+    </div>
+
+    <div class="text-center">
+      <ul class="flex flex-wrap justify-center gap-6 mb-4">
+        <li>
+          <a
+            href="#"
+            class="text-[var(--lightText)] hover:text-[var(--secondary)] transition-colors"
+            >Our Websites</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="text-[var(--lightText)] hover:text-[var(--secondary)] transition-colors"
+            >About Us</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="text-[var(--lightText)] hover:text-[var(--secondary)] transition-colors"
+            >Giving Back</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="text-[var(--lightText)] hover:text-[var(--secondary)] transition-colors"
+            >Reviews</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="text-[var(--lightText)] hover:text-[var(--secondary)] transition-colors"
+            >Talk To Us</a
+          >
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="flex justify-end px-4 lg:!px-16">
+    <div class="flex flex-col md:flex-row justify-end gap-4 md:gap-10 mb-6">
+      <div class="flex items-center !text-[var(--lightText)] gap-2">
+        <span
+          class="iconify text-[var(--secondary)] !w-4.5 !h-4"
+          data-icon="ic:baseline-email"
+          data-inline="false"
+        ></span>
+        <a
+          href="mailto:info@greenlight-digital.co.uk"
+          class="hover:underline base"
+          >info@greenlight-digital.co.uk</a
+        >
+      </div>
+
+      <div class="flex items-center !text-[var(--lightText)] gap-2">
+        <span
+          class="iconify text-[var(--secondary)] !w-4.5 !h-4.5"
+          data-icon="ic:baseline-local-phone"
+          data-inline="false"
+        ></span>
+        <a
+          href="tel:+1234567890"
+          class="hover:underline base text-[var(--lightText)]"
+          >+123 456 7890</a
+        >
+      </div>
+
+      <div class="flex items-center !text-[var(--lightText)] gap-2">
+        <a href="#facebook" class="">
+          <span
+            class="iconify text-[var(--secondary)] !w-4.5 !h-4.5"
+            data-icon="nrk:some-facebook"
+            data-inline="false"
+          ></span>
+        </a>
+
+        <a
+          href="#linkedin"
+          class="hover:underline base text-[var(--lightText)]"
+        >
+          <span
+            class="iconify text-[var(--secondary)] !w-4.5 !h-4.5"
+            data-icon="akar-icons:linkedin-fill"
+            data-inline="false"
+          ></span>
+        </a>
+
+        <a
+          href="#instagram"
+          class="hover:underline base text-[var(--lightText)]"
+        >
+          <span
+            class="iconify text-[var(--secondary)] !w-4.5 !h-4.5"
+            data-icon="nrk:some-instagram"
+            data-inline="false"
+          ></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <div
+    class="flex  flex-col md:flex-row justify-between items-center px-5 bg-[var(--tertiary-dark)] h-[82px] py-3"
+  >
+    <div class="flex gap-4">
+      <a
+        href="#"
+        class="text-[var(--lightText)] hover:text-[var(--secondary)] base transition-colors"
+        >Privacy Policy</a
+      >
+      <a
+        href="#"
+        class="text-[var(--lightText)] hover:text-[var(--secondary)] base transition-colors"
+        >Terms & Conditions</a
+      >
+    </div>
+
+    <p class="text-[var(--lightText)] base">
+      &copy; Green Light Digital 2024
+    </p>
+  </div>
+</footer>
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.js"></script>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
